@@ -1,0 +1,26 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual Environment folder
+venv/
+
+# PyInstaller folders (contain the .exe and other large files)
+build/
+dist/
+*.spec
+
+# Application temporary folders
+cache/
+temp_web/
+
+# Application data and user configuration files (IMPORTANT: Private data)
+src/data/rentals.json
+src/data/user_config.json
+
+# Ignore all executable files
+*.exe
+
+# IDE and editor configuration folders
+.vscode/
+.idea/

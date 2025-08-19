@@ -1,0 +1,28 @@
+# Archivos de caché y logs de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Carpetas de entorno virtual
+venv/
+.venv/
+env/
+ENV/
+
+# Carpetas de empaquetado y distribución de PyInstaller
+build/
+dist/
+*.spec
+
+# Carpetas temporales de la aplicación
+temp_web/
+cache/
+
+# Archivos de datos y configuración del usuario (NO SUBIR A GITHUB)
+src/data/user_config.json
+src/data/rentals.json
+
+# Archivos de configuración de editores de código
+.vscode/
+.idea/
